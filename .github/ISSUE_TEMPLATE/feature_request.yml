@@ -1,0 +1,16 @@
+name: Feature Request
+description: Propose a focused improvement or new capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What workflow or use case does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Suggested API, CLI flags, or evaluation metrics.
