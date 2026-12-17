@@ -22,6 +22,11 @@ def get_runtime() -> ServingRuntime:
     return runtime
 
 
+def get_model():
+    """Backward-compatible helper returning the active fitted valuation model."""
+    return get_runtime().model
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     get_runtime()
