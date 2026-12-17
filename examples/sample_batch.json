@@ -1,0 +1,7 @@
+[
+  {"square_footage": 1450, "bedrooms": 2, "bathrooms": 1.5, "location_score": 7.2},
+  {"square_footage": 2400, "bedrooms": 4, "bathrooms": 2.5, "location_score": 8.6},
+  {"square_footage": 3350, "bedrooms": 5, "bathrooms": 3.5, "location_score": 9.1},
+  {"square_footage": 980, "bedrooms": 1, "bathrooms": 1.0, "location_score": 5.4},
+  {"square_footage": 2100, "bedrooms": 3, "bathrooms": 2.0, "location_score": 6.8}
+]
